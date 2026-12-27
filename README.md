@@ -55,6 +55,7 @@ bundle exec ruby server.rb -d # dev mode
 These don't need credentials or network access:
 
 ```bash
+bundle exec ruby script/reddit_submission_test.rb  # Reddit media selection, local payloads
 bundle exec ruby script/reddit_client_test.rb  # Reddit API client, stubbed HTTP
 bundle exec ruby script/reddit_flow_test.rb    # /r command flow, stubbed Telegram + Reddit
 ```
